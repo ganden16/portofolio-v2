@@ -1,8 +1,10 @@
-import React from 'react';
+import PageHead from '../../components/PageHead';
 
 const DashboardHome = () => {
     return (
-        <div className="max-w-6xl mx-auto space-y-8">
+        <>
+            <PageHead title="Dashboard" />
+            <div className="max-w-6xl mx-auto space-y-8">
             {/* Welcome / Hero */}
             <div className="relative w-full rounded-xl overflow-hidden bg-card-dark min-h-[160px] flex flex-col justify-center px-6 md:px-10 border border-border-dark">
                 <div
@@ -208,6 +210,7 @@ const DashboardHome = () => {
                 </div>
             </div>
         </div>
+      </>
     );
 };
 

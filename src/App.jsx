@@ -13,6 +13,7 @@ import DashboardLayout from './layouts/DashboardLayout';
 import DashboardHome from './pages/dashboard/DashboardHome';
 import GalleryManager from './pages/dashboard/GalleryManager';
 import FrontendLayout from './layouts/FrontendLayout';
+import PageHead from './components/PageHead';
 
 function App() {
   return (
@@ -32,10 +33,10 @@ function App() {
           <DashboardLayout>
             <Routes>
               <Route index element={<DashboardHome />} />
-              <Route path="posts" element={<div><h1>Manage Posts</h1><p className="mt-4 text-text-secondary">CRUD Implementation for Blogs...</p></div>} />
+              <Route path="posts" element={<><PageHead title="Manage Posts" /><div><h1>Manage Posts</h1><p className="mt-4 text-text-secondary">CRUD Implementation for Blogs...</p></div></>} />
               <Route path="gallery" element={<GalleryManager />} />
-              <Route path="analytics" element={<div><h1>Analytics</h1><p className="mt-4 text-text-secondary">Analytics charts coming soon...</p></div>} />
-              <Route path="settings" element={<div><h1>Settings</h1><p className="mt-4 text-text-secondary">Profile and site settings...</p></div>} />
+              <Route path="analytics" element={<><PageHead title="Analytics" /><div><h1>Analytics</h1><p className="mt-4 text-text-secondary">Analytics charts coming soon...</p></div></>} />
+              <Route path="settings" element={<><PageHead title="Settings" /><div><h1>Settings</h1><p className="mt-4 text-text-secondary">Profile and site settings...</p></div></>} />
             </Routes>
           </DashboardLayout>
         } />

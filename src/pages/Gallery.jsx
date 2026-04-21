@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ArrowUpRight, Filter } from 'lucide-react';
 import data from '../data/galleryContent.json';
+import PageHead from '../components/PageHead';
 
 const Gallery = () => {
     const { items, header, filter, creativeProcess } = data;
@@ -13,7 +14,9 @@ const Gallery = () => {
         : items.filter(item => item.category === activeCategory);
 
     return (
-        <div className="container mx-auto px-4 md:px-8 py-20 pb-32">
+        <>
+            <PageHead title="Gallery" />
+            <div className="container mx-auto px-4 md:px-8 py-20 pb-32">
             {/* Header */}
             <div className="text-center max-w-3xl mx-auto mb-16">
                 <motion.h1
@@ -127,6 +130,7 @@ const Gallery = () => {
                 </div>
             </section>
         </div>
+      </>
     );
 };
 

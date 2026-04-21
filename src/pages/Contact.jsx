@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Mail, MapPin, MessageCircle, Send, Sparkles } from 'lucide-react';
 import data from '../data/contactContent.json';
+import PageHead from '../components/PageHead';
 
 const Contact = () => {
     const { header, info, form } = data;
@@ -52,7 +53,9 @@ const Contact = () => {
     };
 
     return (
-        <div className="container mx-auto px-4 md:px-8 py-20 pb-32">
+        <>
+            <PageHead title="Contact" />
+            <div className="container mx-auto px-4 md:px-8 py-20 pb-32">
             <div className="text-center max-w-3xl mx-auto mb-20">
                 <motion.div 
                     initial={{ opacity: 0, y: 20 }}
@@ -220,6 +223,7 @@ const Contact = () => {
                 </motion.div>
             </div>
         </div>
+      </>
     );
 };
 

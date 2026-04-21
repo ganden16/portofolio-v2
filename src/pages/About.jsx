@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 import { MapPin, Briefcase, GraduationCap, Phone, ExternalLink } from 'lucide-react';
 import data from '../data/aboutContent.json';
 import meImage from '../assets/images/me/me2.png';
+import PageHead from '../components/PageHead';
 
 const About = () => {
     const { header, story, personalInfo, skills, experienceTitle, experience } = data;
@@ -13,7 +14,9 @@ const About = () => {
     };
 
     return (
-        <div className="container mx-auto px-4 md:px-8 py-20 pb-32">
+        <>
+            <PageHead title="About" />
+            <div className="container mx-auto px-4 md:px-8 py-20 pb-32">
             <motion.div 
                 initial="hidden"
                 animate="visible"
@@ -143,6 +146,7 @@ const About = () => {
                 </motion.section>
             </motion.div>
         </div>
+      </>
     );
 };
 

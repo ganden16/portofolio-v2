@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 import { Calendar, Clock, ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import data from '../data/blogContent.json';
+import PageHead from '../components/PageHead';
 
 const Blog = () => {
     const { articles, header, tags, featuredBadge, readArticleBtn, minReadLabel, empty, newsletter } = data;
@@ -13,7 +14,9 @@ const Blog = () => {
     };
 
     return (
-        <div className="container mx-auto px-4 md:px-8 py-20 pb-32">
+        <>
+            <PageHead title="Blog" />
+            <div className="container mx-auto px-4 md:px-8 py-20 pb-32">
             {/* Header */}
             <div className="text-center max-w-3xl mx-auto mb-16">
                 <motion.div
@@ -141,6 +144,7 @@ const Blog = () => {
             )}
 
         </div>
+      </>
     );
 };
 

@@ -6,6 +6,7 @@ import homeContent from '../data/homeContent.json';
 import blogContent from '../data/blogContent.json';
 import projectsContent from '../data/projectsContent.json';
 import meImage from '../assets/images/me/me1.png';
+import PageHead from '../components/PageHead';
 
 // Eager-load all project images via Vite glob
 const projectImageModules = import.meta.glob('../assets/images/projects/*', { eager: true });
@@ -40,7 +41,9 @@ const Home = () => {
     };
 
     return (
-        <div className="container mx-auto px-4 md:px-8">
+        <>
+            <PageHead title="Home" />
+            <div className="container mx-auto px-4 md:px-8">
             {/* Hero Section */}
             <section className="min-h-[85vh] py-20 relative flex items-center">
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 md:gap-16 items-center w-full relative z-10">
@@ -242,6 +245,7 @@ const Home = () => {
                 </div>
             </section>
         </div>
+      </>
     );
 };
 

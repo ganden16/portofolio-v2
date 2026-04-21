@@ -4,6 +4,7 @@ import { Github, ExternalLink, Folder, Star, Blocks, Database, Cloud, Code2, Set
 import { Link } from 'react-router-dom';
 import data from '../data/projectsContent.json';
 import certData from '../data/certificatesContent.json';
+import PageHead from '../components/PageHead';
 
 // Eager-load all certificate images via Vite glob
 const certImageModules = import.meta.glob('../assets/images/certificates/*', { eager: true });
@@ -78,7 +79,9 @@ const Projects = () => {
     };
 
     return (
-        <div className="container mx-auto px-4 md:px-8 py-20 pb-32">
+        <>
+            <PageHead title="Projects" />
+            <div className="container mx-auto px-4 md:px-8 py-20 pb-32">
             {/* Header */}
             <div className="text-center max-w-3xl mx-auto mb-20 pt-10">
                 <motion.div 
@@ -415,6 +418,7 @@ const Projects = () => {
                 </div>
             </section>
         </div>
+      </>
     );
 };
 

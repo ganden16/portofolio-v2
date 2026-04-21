@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Plus, Edit2, Trash2, Image as ImageIcon } from 'lucide-react';
 import axios from 'axios';
+import PageHead from '../../components/PageHead';
 
 const GalleryManager = () => {
     const [items, setItems] = useState([]);
@@ -16,7 +17,9 @@ const GalleryManager = () => {
     }, []);
 
     return (
-        <div className="space-y-6">
+        <>
+            <PageHead title="Gallery Manager" />
+            <div className="space-y-6">
             <div className="flex justify-between items-center">
                 <h2 className="text-2xl font-bold">Manage Gallery</h2>
                 <button
@@ -92,6 +95,7 @@ const GalleryManager = () => {
                 </div>
             )}
         </div>
+      </>
     );
 };
 

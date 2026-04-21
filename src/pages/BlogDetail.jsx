@@ -3,6 +3,7 @@ import { useParams, Link, useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Calendar, Clock, ArrowLeft, User } from 'lucide-react';
 import data from '../data/blogContent.json';
+import PageHead from '../components/PageHead';
 
 const BlogDetail = () => {
     const { slug } = useParams();
@@ -31,7 +32,9 @@ const BlogDetail = () => {
     };
 
     return (
-        <div className="container mx-auto px-4 md:px-8 py-20 pb-32 max-w-4xl">
+        <>
+            <PageHead title={article ? article.title : "Artikel Tidak Ditemukan"} />
+            <div className="container mx-auto px-4 md:px-8 py-20 pb-32 max-w-4xl">
             {/* Nav Back */}
             <Link to="/blog" className="inline-flex items-center gap-2 text-text-muted hover:text-primary transition-colors font-medium mb-12 group">
                 <ArrowLeft size={20} className="group-hover:-translate-x-1 transition-transform" />
@@ -124,6 +127,7 @@ const BlogDetail = () => {
                 </div>
             </section>
         </div>
+      </>
     );
 };
 
