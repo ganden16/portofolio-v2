@@ -1,0 +1,73 @@
+{
+  "header": {
+    "titleLine1": "Tantangan ",
+    "titleBadge": "Kode & Solusi",
+    "subtitle": "Perjalanan saya sebagai Fullstack Web Developer"
+  },
+  "story": {
+    "title": "Membangun Ekosistem Aplikasi dari Nol",
+    "paragraphs": [
+      "Nama panggilan saya Alvin. Saya adalah seorang Fullstack Web Developer yang tinggal di perbatasan industri yang sibuk secara digital. Domisili di Desa Sawotratap, Gedangan, Sidoarjo. Fokus utama saya adalah pengembangan kode dan infrastruktur sistem, di mana setiap aplikasi dituntut untuk berjalan cepat, aman, dan mudah diskalakan (scaleable).",
+      "Keseharian saya melibatkan pengerjaan dari awal ('build from scratch') hingga ke tahap menjaga proyek berkelanjutan ('maintain project'). Saya sangat terlatih mengkonsumsi API secara efisien, mengelola webhook logika rumit, dan melakukan injeksi tugas asinkron (job async) di backend sembari membangun antarmuka frontend yang modern di waktu bersamaan."
+    ]
+  },
+  "personalInfo": [
+    {
+      "label": "Nama Lengkap",
+      "val": "Achmad Alvin Ardiansyah"
+    },
+    {
+      "label": "Domisili",
+      "val": "Sidoarjo, Jawa Timur"
+    },
+    {
+      "label": "Pendidikan",
+      "val": "S1 Sistem Informasi - UNESA"
+    },
+    {
+      "label": "Kontak Aktif",
+      "val": "0895-7060-77200"
+    }
+  ],
+  "skills": {
+    "title": "Keahlian Praktis Saya",
+    "list": [
+      "Arsitektur Aplikasi & Basis Data (Relational & NoSQL)",
+      "Logika Latar Belakang (Async Jobs, Queue, Webhooks)",
+      "Konsumsi Komunikasi API (REST)",
+      "Otomatisasi, CI/CD Linux, dan Container (Docker/VPS)",
+      "Desain Frontend Responsif dan Eksekusi Antarmuka Skalabel"
+    ]
+  },
+  "experienceTitle": "Rekam Jejak",
+  "experience": [
+    {
+      "id": 1,
+      "role": "Fullstack Web Developer",
+      "company": "Pifacia",
+      "duration": "Mei 2025 - Sekarang",
+      "description": "Bertanggung jawab memimpin pengembangan dan asitektur aplikasi omnichannel. Berfokus sepenuhnya dalam menghandle berbagai tantangan integrasi platform omnichannel dengan stack Vue.js dan Laravel di tingkat menengah-lanjut."
+    },
+    {
+      "id": 2,
+      "role": "Freelance Programmer",
+      "company": "Manajemen Klien Eksternal",
+      "duration": "2025 - Sekarang",
+      "description": "Menjalankan bisnis lepas independen yang merancang, membuat, serta memperbaiki kode sumber (source-code) website digital skala kecil hingga berstandar bisnis untuk pesanan para klien."
+    },
+    {
+      "id": 3,
+      "role": "Pengembang Web (Tugas Akhir Skripsi)",
+      "company": "Universitas Negeri Surabaya",
+      "duration": "2024 - 2025",
+      "description": "Menyelesaikan riset penyusunan dan rilis aplikasi toko online berbasis web inovatif. Disertai dengan penanaman algoritma 'forecasting' mutakhir memadukan teknologi kuat kombinasi Next.js, Laravel, serta fungsionalitas Django."
+    },
+    {
+      "id": 4,
+      "role": "Magang Junior Developer",
+      "company": "PT OTAK KANAN",
+      "duration": "Okt 2023 - Des 2023",
+      "description": "Bergabung ke dalam tim teknis harian perusahaan. Ditugaskan langsung merancang arsitektur sistem informasi absensi kepegawaian modern yang tervalidasi menggunakan framework Laravel murni."
+    }
+  ]
+}

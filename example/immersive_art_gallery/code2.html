@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Immersive Art Gallery</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Icons -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#5b13ec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#161022",
+                        "surface-dark": "#1e172e",
+                        "surface-light": "#ffffff",
+                    },
+                    fontFamily: {
+                        sans: ["Manrope", "sans-serif"],
+                        display: ["Manrope", "sans-serif"],
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar for horizontal scrolling areas */
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display min-h-screen flex flex-col">
+<!-- Header -->
+<header class="sticky top-0 z-50 w-full bg-background-light/90 dark:bg-background-dark/90 backdrop-blur-md border-b border-slate-200 dark:border-white/10">
+<div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex h-16 items-center justify-between">
+<!-- Logo -->
+<div class="flex items-center gap-2">
+<div class="flex items-center justify-center size-8 rounded-lg bg-primary text-white">
+<span class="material-symbols-outlined text-xl">palette</span>
+</div>
+<span class="text-lg font-bold tracking-tight">Art Portfolio</span>
+</div>
+<!-- Navigation -->
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium text-slate-600 dark:text-slate-400 hover:text-primary dark:hover:text-primary transition-colors" href="#">Home</a>
+<a class="text-sm font-medium text-primary dark:text-primary" href="#">Gallery</a>
+<a class="text-sm font-medium text-slate-600 dark:text-slate-400 hover:text-primary dark:hover:text-primary transition-colors" href="#">Exhibitions</a>
+<a class="text-sm font-medium text-slate-600 dark:text-slate-400 hover:text-primary dark:hover:text-primary transition-colors" href="#">About</a>
+<a class="text-sm font-medium text-slate-600 dark:text-slate-400 hover:text-primary dark:hover:text-primary transition-colors" href="#">Contact</a>
+</nav>
+<!-- Actions -->
+<div class="flex items-center gap-3">
+<button class="flex items-center justify-center size-9 rounded-full bg-slate-200 dark:bg-white/5 text-slate-700 dark:text-white hover:bg-primary/20 hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">search</span>
+</button>
+<button class="hidden sm:flex items-center justify-center size-9 rounded-full bg-slate-200 dark:bg-white/5 text-slate-700 dark:text-white hover:bg-primary/20 hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">shopping_bag</span>
+</button>
+<button class="md:hidden flex items-center justify-center size-9 rounded-full bg-slate-200 dark:bg-white/5 text-slate-700 dark:text-white">
+<span class="material-symbols-outlined text-[20px]">menu</span>
+</button>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow">
+<!-- Hero Section -->
+<section class="relative py-16 px-4 sm:px-6 lg:px-8 max-w-[1440px] mx-auto">
+<div class="flex flex-col items-center text-center space-y-4">
+<span class="inline-flex items-center rounded-full bg-primary/10 px-3 py-1 text-xs font-medium text-primary ring-1 ring-inset ring-primary/20">Curated Collection</span>
+<h1 class="text-4xl md:text-6xl font-extrabold tracking-tight text-slate-900 dark:text-white">
+                    My Gallery
+                </h1>
+<p class="max-w-2xl text-lg text-slate-600 dark:text-slate-400">
+                    Explore a collection of my digital and traditional artworks, curated like a digital museum exhibition. Dive into the details of each piece.
+                </p>
+</div>
+<!-- Filters -->
+<div class="mt-10 flex flex-wrap justify-center gap-3">
+<button class="group relative flex items-center gap-2 rounded-full bg-primary px-5 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-primary/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-all">
+<span>All Works</span>
+</button>
+<button class="group relative flex items-center gap-2 rounded-full bg-white dark:bg-white/5 px-5 py-2.5 text-sm font-medium text-slate-700 dark:text-slate-300 ring-1 ring-inset ring-slate-300 dark:ring-white/10 hover:bg-slate-50 dark:hover:bg-white/10 transition-all">
+<span>Oil Paintings</span>
+<span class="flex items-center justify-center rounded-full bg-slate-100 dark:bg-white/10 px-1.5 py-0.5 text-xs text-slate-500 dark:text-slate-400">12</span>
+</button>
+<button class="group relative flex items-center gap-2 rounded-full bg-white dark:bg-white/5 px-5 py-2.5 text-sm font-medium text-slate-700 dark:text-slate-300 ring-1 ring-inset ring-slate-300 dark:ring-white/10 hover:bg-slate-50 dark:hover:bg-white/10 transition-all">
+<span>Digital Art</span>
+<span class="flex items-center justify-center rounded-full bg-slate-100 dark:bg-white/10 px-1.5 py-0.5 text-xs text-slate-500 dark:text-slate-400">24</span>
+</button>
+<button class="group relative flex items-center gap-2 rounded-full bg-white dark:bg-white/5 px-5 py-2.5 text-sm font-medium text-slate-700 dark:text-slate-300 ring-1 ring-inset ring-slate-300 dark:ring-white/10 hover:bg-slate-50 dark:hover:bg-white/10 transition-all">
+<span>Sketches</span>
+<span class="flex items-center justify-center rounded-full bg-slate-100 dark:bg-white/10 px-1.5 py-0.5 text-xs text-slate-500 dark:text-slate-400">8</span>
+</button>
+<button class="group relative flex items-center gap-2 rounded-full bg-white dark:bg-white/5 px-5 py-2.5 text-sm font-medium text-slate-700 dark:text-slate-300 ring-1 ring-inset ring-slate-300 dark:ring-white/10 hover:bg-slate-50 dark:hover:bg-white/10 transition-all">
+<span>2023 Collection</span>
+</button>
+<!-- Sort Dropdown Trigger (Visual Only) -->
+<div class="ml-auto hidden md:block">
+<button class="flex items-center gap-2 text-sm font-medium text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">sort</span>
+                        Sort by Date
+                    </button>
+</div>
+</div>
+</section>
+<!-- Featured Carousel (Horizontal Scroll) -->
+<section class="mb-16 pl-4 sm:pl-6 lg:pl-8">
+<div class="flex items-center justify-between pr-4 sm:pr-6 lg:pr-8 mb-6 max-w-[1440px] mx-auto">
+<h2 class="text-2xl font-bold text-slate-900 dark:text-white">Featured Masterpieces</h2>
+<div class="flex gap-2">
+<button class="rounded-full bg-slate-200 dark:bg-white/5 p-2 text-slate-600 dark:text-slate-400 hover:bg-primary hover:text-white dark:hover:bg-primary dark:hover:text-white transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<button class="rounded-full bg-slate-200 dark:bg-white/5 p-2 text-slate-600 dark:text-slate-400 hover:bg-primary hover:text-white dark:hover:bg-primary dark:hover:text-white transition-colors">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="flex overflow-x-auto gap-6 pb-8 hide-scrollbar snap-x">
+<!-- Card 1 -->
+<div class="snap-center shrink-0 w-[85vw] sm:w-[600px] h-[400px] relative rounded-2xl overflow-hidden group cursor-pointer">
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent z-10 opacity-80 transition-opacity duration-300 group-hover:opacity-100"></div>
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Abstract colorful painting with flowing shapes" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCWVVcFXU-FCswO0_X53QVsNHNZSNlVnF6M4Cvh-cp94Y4wIoMYCCNVU8k6TYX-W8lPRCRgTKQzGR-dSL6m6VYOozD5vHocLUxEJCymLFjgfuhiyj6xc-kxLnHvph0CuSzv_FgBB8Yo9aI5Su1dxa3RF8eQgFBrbAH-Wz8jutQywpxxrH1qkERZdcwBBGH4jdYiUI6KhWJFDPGrS1vk9lRYO0L2JJVo8ENRNlwNrfd3E0HhK_UhFjEgaWe8TuSNSPh1E4tsK6bgIcA');"></div>
+<div class="absolute bottom-0 left-0 p-8 z-20 w-full transform transition-transform duration-500 translate-y-2 group-hover:translate-y-0">
+<div class="flex items-end justify-between">
+<div>
+<span class="text-primary font-medium tracking-wider text-sm uppercase mb-2 block">Oil on Canvas</span>
+<h3 class="text-3xl font-bold text-white mb-2">Neon Dreams</h3>
+<p class="text-slate-300 text-sm max-w-md line-clamp-2 opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100">A vibrant exploration of city lights reflecting on wet pavement during a midnight storm.</p>
+</div>
+<span class="hidden sm:flex items-center justify-center size-12 rounded-full bg-white/20 backdrop-blur-md text-white border border-white/30 group-hover:bg-primary group-hover:border-primary transition-all duration-300">
+<span class="material-symbols-outlined">arrow_outward</span>
+</span>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="snap-center shrink-0 w-[85vw] sm:w-[600px] h-[400px] relative rounded-2xl overflow-hidden group cursor-pointer">
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent z-10 opacity-80 transition-opacity duration-300 group-hover:opacity-100"></div>
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Vibrant modern art with red and blue textures" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAGsV5OwT5Tz0pNkr7ZuKE97Bk66zP5-tGnZ3C7ESaDwXIBDwQrszuGRyy_XQYjebrE7zSLY4tWD6HeNglMAS7_aj9ljORFBaNKle6BtquWfTLu83WsD3_h8mE_N6xdT-Peebyt-kLAZNolOeK4ryft6XU7hcPp7IFW8klHG3Q7MJeX_2S-WLtWASQz-LwgUNjRxIMfDiyuvuNs8CYLswKg4_ZrT6kFakRRdS0b7nW6petV4jQ1jm3FS3fxjCCp6K6oKFhF9nUqvw4');"></div>
+<div class="absolute bottom-0 left-0 p-8 z-20 w-full transform transition-transform duration-500 translate-y-2 group-hover:translate-y-0">
+<div class="flex items-end justify-between">
+<div>
+<span class="text-primary font-medium tracking-wider text-sm uppercase mb-2 block">Digital Art</span>
+<h3 class="text-3xl font-bold text-white mb-2">Silent Observer</h3>
+<p class="text-slate-300 text-sm max-w-md line-clamp-2 opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100">Digital composition representing the quiet gaze of nature upon urban development.</p>
+</div>
+<span class="hidden sm:flex items-center justify-center size-12 rounded-full bg-white/20 backdrop-blur-md text-white border border-white/30 group-hover:bg-primary group-hover:border-primary transition-all duration-300">
+<span class="material-symbols-outlined">arrow_outward</span>
+</span>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="snap-center shrink-0 w-[85vw] sm:w-[600px] h-[400px] relative rounded-2xl overflow-hidden group cursor-pointer">
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent z-10 opacity-80 transition-opacity duration-300 group-hover:opacity-100"></div>
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Dark textured abstract background with gold accents" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC_7dwV5CJcU9r0X5jJ1FLywgpn4nAbeN13rH9wC8mIOgvDBmYqhE4PgudbZkWig6L9DAruuwzVolK6SathxN-sp5xq7-bEIPceyGUnlw-Z0wkAa58H2EVQas4-9hFPJctlFqWNjV8aiszhNpv7BTQmXYpcc6qxmvnDuDLlC_3KxVcILi0UEpy_Eil4KvfF2SNV0fKQx5I8TOGskgQa54aKK41I4_VNkrRpjz2zNHqXKOIwASUhTv1-5ANyawDAyP0P0aWQN2HvdBo');"></div>
+<div class="absolute bottom-0 left-0 p-8 z-20 w-full transform transition-transform duration-500 translate-y-2 group-hover:translate-y-0">
+<div class="flex items-end justify-between">
+<div>
+<span class="text-primary font-medium tracking-wider text-sm uppercase mb-2 block">Mixed Media</span>
+<h3 class="text-3xl font-bold text-white mb-2">Golden Void</h3>
+<p class="text-slate-300 text-sm max-w-md line-clamp-2 opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100">Gold leaf and acrylic on dark canvas, exploring themes of wealth and emptiness.</p>
+</div>
+<span class="hidden sm:flex items-center justify-center size-12 rounded-full bg-white/20 backdrop-blur-md text-white border border-white/30 group-hover:bg-primary group-hover:border-primary transition-all duration-300">
+<span class="material-symbols-outlined">arrow_outward</span>
+</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Masonry Grid Section -->
+<section class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 pb-20">
+<h2 class="text-2xl font-bold text-slate-900 dark:text-white mb-6">Latest Additions</h2>
+<div class="columns-1 sm:columns-2 lg:columns-3 gap-6 space-y-6">
+<!-- Item 1 -->
+<div class="break-inside-avoid relative group rounded-xl overflow-hidden bg-surface-light dark:bg-surface-dark shadow-lg ring-1 ring-slate-200 dark:ring-white/10">
+<img alt="Abstract floral painting" class="w-full h-auto object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Colorful abstract floral arrangement" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnLG_clj4c2-2BNuwrZuuXizxuX-zUSuPpVPZnLfAt7olS1UEcGXg0IFWfvGFydUl7-e9VBgSJIESIL6U5NJ-pe1jyyj8viZwxZVPHjuhLjyX0OJkRNSIWTatd8hb4LnJ-rIvQkCUkD0tkVsdFvkUbHCrhpiPRtJoUUCor_NccOB5QsTF5rh1rO8nsRimdGkWjUSvp_tLODfzxK_oSCQkhe1A5NxXg0ZcbqpS_qqUm3j-wXckdKWrWaOBmT9FWB1RL2Q7ZB-Jcejw"/>
+<div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+<span class="text-xs text-primary font-bold uppercase tracking-wider">2023</span>
+<h4 class="text-white text-xl font-bold">Blooming Chaos</h4>
+<div class="flex gap-3 mt-3">
+<button class="bg-white/10 hover:bg-white/20 p-2 rounded-full text-white backdrop-blur-sm transition-colors">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+<button class="bg-white/10 hover:bg-white/20 p-2 rounded-full text-white backdrop-blur-sm transition-colors">
+<span class="material-symbols-outlined text-[20px]">share</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="break-inside-avoid relative group rounded-xl overflow-hidden bg-surface-light dark:bg-surface-dark shadow-lg ring-1 ring-slate-200 dark:ring-white/10">
+<img alt="Geometric shapes artwork" class="w-full h-auto object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Modern geometric shapes in blue and orange" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBiyYRTl0l4ey5ZnubTLhdkpflpLjtOJ5NKb5qlyMDtTbVmbfwL5Invdt4DQxjtl2HNhEuXTk1cPS1kR0kycEu1VFjTqCLawECzprYFYHLa9vW8StUd5C2Tt2bwR7qr7Xn9G7henTCk7wAiilSfAoiTAanqVhEl2RxYvRUTKUmIQ1-GIrKTitOelK2ecuEcphgCgVXt3spsVo-t-yRsYS4UMTFQpICCex0ewpfzsyJ1u-3VPZ6_BN3cZY83fgqn11pMF2KYNX-vFqQ"/>
+<div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+<span class="text-xs text-primary font-bold uppercase tracking-wider">2022</span>
+<h4 class="text-white text-xl font-bold">Geometry of Soul</h4>
+<div class="flex gap-3 mt-3">
+<button class="bg-white/10 hover:bg-white/20 p-2 rounded-full text-white backdrop-blur-sm transition-colors">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+<button class="bg-white/10 hover:bg-white/20 p-2 rounded-full text-white backdrop-blur-sm transition-colors">
+<span class="material-symbols-outlined text-[20px]">share</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="break-inside-avoid relative group rounded-xl overflow-hidden bg-surface-light dark:bg-surface-dark shadow-lg ring-1 ring-slate-200 dark:ring-white/10">
+<img alt="Dark surreal landscape" class="w-full h-auto object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Surreal landscape with dark tones and fog" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzk6xO5XemdaY7IfeFKFv3tmWRXnG3w701Uh56wWqH09GkjI7HbiZ-V-D0S1l4-RwLe1_SKk7X_oQduRk8VoV8ywWN02yk6NQMcBF460dwe3oC7hnuaWyWbo0J8cTkf-BwnJpptTKpE7Ob9JD0Xf6NJdPK2S7pYhDXg7sSNeqsTgmXLWB0mRDXlYnp4-5hX-wfPHU_gx9hsgSjRJBFmu5FWWtfNkUlsdJQGUIfdpb0G4T9rYw2wp5ZviptQ7JtY3p8rO4FKkyrjWs"/>
+<div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+<span class="text-xs text-primary font-bold uppercase tracking-wider">2023</span>
+<h4 class="text-white text-xl font-bold">The Path Less Taken</h4>
+<div class="flex gap-3 mt-3">
+<button class="bg-white/10 hover:bg-white/20 p-2 rounded-full text-white backdrop-blur-sm transition-colors">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+<button class="bg-white/10 hover:bg-white/20 p-2 rounded-full text-white backdrop-blur-sm transition-colors">
+<span class="material-symbols-outlined text-[20px]">share</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Item 4 -->
+<div class="break-inside-avoid relative group rounded-xl overflow-hidden bg-surface-light dark:bg-surface-dark shadow-lg ring-1 ring-slate-200 dark:ring-white/10">
+<img alt="Sculpture digital art" class="w-full h-auto object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Digital render of a marble sculpture glitching" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJ5t-G_SwrVqy2z8OQwGYsbxFdMKGdrlqRXdrhz3Uih6Cs__VIMY3T_wfJifAYQdxkl9PDPOwQY4fjal6IkHer5ZQKWuMv8OjsaMljOIiXrhWbIe8dJVeDXyR41Ef-FWNw5KrIM9Kyw2yPllzwDnV81d0C988h39FSC5mGMkUu7auQJloOlzp8f0GXskt_az_jsyHcfkHxfC8Nn9QKbuJbBWSF2MUNxR6alWbBzYAqaC6QDVLLPNyIns8XQdt0JvJQ_nUOCGKUH2w"/>
+<div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+<span class="text-xs text-primary font-bold uppercase tracking-wider">2023</span>
+<h4 class="text-white text-xl font-bold">Digital Marble</h4>
+<div class="flex gap-3 mt-3">
+<button class="bg-white/10 hover:bg-white/20 p-2 rounded-full text-white backdrop-blur-sm transition-colors">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+<button class="bg-white/10 hover:bg-white/20 p-2 rounded-full text-white backdrop-blur-sm transition-colors">
+<span class="material-symbols-outlined text-[20px]">share</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Item 5 -->
+<div class="break-inside-avoid relative group rounded-xl overflow-hidden bg-surface-light dark:bg-surface-dark shadow-lg ring-1 ring-slate-200 dark:ring-white/10">
+<img alt="Abstract texture art" class="w-full h-auto object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Acrylic paint texture close up colorful" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgtBlRdxtz3IXLTVGJTvm7HC44iQAh62QUIZbC5rRKz9wgwoDHM2gG61lQyHH0fHDjZOoge0qIIA1JmaFB7FDnWUMRePGhJnUIm09JK7tSo05PatX25jxLE5SQAQ8pGStP9TdMjLQ5i7eC-DWn6HBRiyUXIgLva6Tvwlxep12n8LKE5GcDUHPP03wlOTA8vQpuCaQCjvM7rdesz9Mu34nnEJhIAf8qSpb6ourrY4qkSATrgO_HiQaHc74Njr_IMISIRJ-KZb7K8k0"/>
+<div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+<span class="text-xs text-primary font-bold uppercase tracking-wider">2021</span>
+<h4 class="text-white text-xl font-bold">Layers of Time</h4>
+<div class="flex gap-3 mt-3">
+<button class="bg-white/10 hover:bg-white/20 p-2 rounded-full text-white backdrop-blur-sm transition-colors">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+<button class="bg-white/10 hover:bg-white/20 p-2 rounded-full text-white backdrop-blur-sm transition-colors">
+<span class="material-symbols-outlined text-[20px]">share</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Item 6 -->
+<div class="break-inside-avoid relative group rounded-xl overflow-hidden bg-surface-light dark:bg-surface-dark shadow-lg ring-1 ring-slate-200 dark:ring-white/10">
+<img alt="Retro wave grid landscape" class="w-full h-auto object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Synthwave style landscape with sun and grid" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDWsMaNhktCGurvAMe_aW_IVuaL9308lrLBddwfCvQMYTVIERvCAE7FSkOK2WgxtqunQHpWm5_6VNUxq9V3q2tZ-eZR7NZPZk-E0WIxY8BbGloWqkbx3DAzHpKjAOREu_ofO38PvcclfBT007qne9JX5vGXqDCLKjm4iqw3tThKe-E13nkB1SKZtPMczyFanI0KYtfR8arNFUarePbNqzfV8WJ6hkVDnuR8PvTJcbzTydW1q3s_TEhD3CAvoZgJwApJ2XD25XpvWM"/>
+<div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+<span class="text-xs text-primary font-bold uppercase tracking-wider">2020</span>
+<h4 class="text-white text-xl font-bold">Future Nostalgia</h4>
+<div class="flex gap-3 mt-3">
+<button class="bg-white/10 hover:bg-white/20 p-2 rounded-full text-white backdrop-blur-sm transition-colors">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+<button class="bg-white/10 hover:bg-white/20 p-2 rounded-full text-white backdrop-blur-sm transition-colors">
+<span class="material-symbols-outlined text-[20px]">share</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-12 flex justify-center">
+<button class="rounded-full bg-surface-light dark:bg-white/5 border border-slate-200 dark:border-white/10 px-8 py-3 text-sm font-semibold text-slate-900 dark:text-white hover:bg-primary/10 hover:border-primary dark:hover:border-primary transition-all">
+                    Load More Artworks
+                </button>
+</div>
+</section>
+</main>
+<!-- Minimal Footer -->
+<footer class="bg-surface-light dark:bg-surface-dark border-t border-slate-200 dark:border-white/10 py-12">
+<div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="flex items-center gap-2">
+<div class="flex items-center justify-center size-6 rounded bg-primary text-white">
+<span class="material-symbols-outlined text-sm">palette</span>
+</div>
+<span class="text-slate-900 dark:text-white font-bold">Art Portfolio</span>
+</div>
+<div class="flex gap-6 text-sm text-slate-500 dark:text-slate-400">
+<a class="hover:text-primary transition-colors" href="#">Instagram</a>
+<a class="hover:text-primary transition-colors" href="#">Twitter</a>
+<a class="hover:text-primary transition-colors" href="#">Behance</a>
+<a class="hover:text-primary transition-colors" href="#">Dribbble</a>
+</div>
+<p class="text-xs text-slate-400 dark:text-slate-600">
+                © 2023 Art Portfolio. All rights reserved.
+            </p>
+</div>
+</footer>
+</body></html>

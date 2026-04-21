@@ -1,0 +1,65 @@
+{
+  "header": {
+    "titleLine1": "Terkoneksi",
+    "titleBadge": "Sekarang",
+    "subtitle": "Diskusikan proyek web Anda, berkolaborasi dalam arsitektur digital, atau sapalah saya melalui jalur di bawah."
+  },
+  "infoTitle": "Informasi Kontak",
+  "info": [
+    {
+      "icon": "MessageCircle",
+      "label": "WhatsApp / Telepon",
+      "value": "0895-7060-77200",
+      "link": "https://wa.me/62895706077200"
+    },
+    {
+      "icon": "Mail",
+      "label": "Alamat Email",
+      "value": "alvindian58@gmail.com",
+      "link": "mailto:alvindian58@gmail.com"
+    },
+    {
+      "icon": "MapPin",
+      "label": "Lokasi Domisili",
+      "value": "Dusun Pager, Sawotratap, Gedangan, Sidoarjo",
+      "link": "https://maps.google.com/"
+    }
+  ],
+  "socialsTitle": "Jejaring Sosial",
+  "socials": [
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/in/alvindian",
+      "icon": "Linkedin"
+    },
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/alvinn_ardi",
+      "icon": "Instagram"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://github.com/ganden16",
+      "icon": "Github"
+    },
+    {
+      "name": "Telegram",
+      "url": "https://t.me/alvinn_ardi",
+      "icon": "Send"
+    }
+  ],
+  "form": {
+    "title": "Kirim Pesan",
+    "nameLabel": "Nama Lengkap",
+    "namePlaceholder": "John Doe",
+    "emailLabel": "Alamat Email",
+    "emailPlaceholder": "john@example.com",
+    "subjectLabel": "Subjek Permintaan",
+    "subjectPlaceholder": "Diskusi Kolaborasi",
+    "messageLabel": "Pesan Rinci",
+    "messagePlaceholder": "Ceritakan gagasan aplikasi inovatif Anda...",
+    "btnText": "Kirim Melalui Form",
+    "btnSending": "Mengirim...",
+    "successAlert": "Pesan Terkirim! Alvin akan merespons sesegera mungkin."
+  }
+}

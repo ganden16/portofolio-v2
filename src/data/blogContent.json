@@ -1,0 +1,158 @@
+{
+  "header": {
+    "badge": "Pemikiran & Wawasan",
+    "titleLine1": "Blog",
+    "titleBadge": "Jurnal",
+    "subtitle": "Tulisan tentang desain, pengembangan, dan proses kreatif saya dalam membangun pengalaman web modern."
+  },
+  "tags": [
+    "Semua",
+    "Pengembangan Web",
+    "Sistem Desain",
+    "Tutorial",
+    "Karir",
+    "Open Source"
+  ],
+  "featuredBadge": "UNGGULAN",
+  "readArticleBtn": "Baca Artikel",
+  "minReadLabel": "mnt baca",
+  "empty": {
+    "title": "Belum ada artikel yang diterbitkan.",
+    "subtitle": "Silakan mampir lagi nanti untuk membaca tulisan terbaru saya."
+  },
+  "newsletter": {
+    "title": "Dapatkan Tulisan Terbaru.",
+    "subtitle": "Bergabunglah dengan 2.000+ pembaca lainnya. Tidak ada spam, janji.",
+    "placeholder": "Alamat email Anda",
+    "btnText": "Berlangganan"
+  },
+  "articles": [
+    {
+      "id": 1,
+      "slug": "menguasai-react-server-components",
+      "title": "Menguasai React Server Components",
+      "category": "Pengembangan Web",
+      "author": "Achmad Alvin Ardiansyah",
+      "excerpt": "Panduan mendalam tentang arsitektur aplikasi React masa depan.",
+      "content": "React Server Components mengubah cara kerja kita dalam membangun antarmuka web. Sejak kemunculan Next.js App Router, pemahaman tentang kapan harus menggunakan server component dan client component menjadi sangat vital karena akan berpengaruh besar terhadap proses data fetching dan bundle javascript.",
+      "fullContent": [
+        "Pengenalan Next.js App Router telah mengguncang standar industri pengembangan front-end secara mendalam. Konsep React Server Components (RSC) memberikan cara brilian dan elegan untuk mengeksekusi dependensi besar secara murni di sisi server, membuat proses memuat halaman menjadi jauh lebih efisien tanpa mengorbankan interaktivitas.",
+        "Pertanyaan yang paling sering ditanyakan oleh engineer yang sedang bertransisi adalah: Kapan saya harus mengeksplisitkan Client Components ('use client') dan kapan saya harus mempertahankan Server Components bawaan?",
+        "Jawabannya sebenarnya cukup intuitif. Segala sesuatu yang memerlukan interaktivitas dari pengguna (seperti mendengarkan event onClick, onChange), memerlukan siklus hidup dan state (seperti penggunaan useState, useEffect), atau melibatkan custom hooks dari ekosistem, secara otomatis harus menjadi Client Components.",
+        "Meskipun begitu, jika sebuah file hanya berisi data statis yang ditarik dari database (seperti halnya artikel blog ini yang langsung menarik JSON murni), itu sangat disarankan menjadi Server Component murni. Ini akan menghemat banyak bundle size javascript yang harus diunduh di perangkat keras para pengunjung website Anda.",
+        "Tentu saja, perjalanan menguasai RSC tidak berhenti di membedakan kedua ranah ini. Kita masih harus berhadapan dengan pola interleaving arsitektur tinggi. Kita bisa menyuntikkan Server Components ke dalam Client Component sejauh itu dilempar sebagai referensi properti children. Sangat menarik untuk dipelajari lebih jauh, bukan?"
+      ],
+      "created_at": "2026-03-15T10:00:00Z",
+      "image_url": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?auto=format&fit=crop&q=80&w=1200",
+      "readTime": 5
+    },
+    {
+      "id": 2,
+      "slug": "mendesain-sistem-gelap-dark-mode-dengan-sempurna",
+      "title": "Mendesain Sistem Gelap (Dark Mode) dengan Sempurna",
+      "category": "Sistem Desain",
+      "author": "Achmad Alvin Ardiansyah",
+      "excerpt": "Ini adalah metodologi merancang dark mode yang baik untuk mata pengguna Anda.",
+      "content": "Desain Dark Mode tidak semudah mengatur background: #111 and color: #fff. Ada tingkat kontras, saturasi aksen warna, dan kedalaman (glassmorphism/shadows) yang bekerja secara berbeda pada kanvas gelap dibandingkan kanvas terang. Mari kita breakdown satu-satu cara menerapkan the perfect dark mode.",
+      "fullContent": [
+        "Fenomena dark mode atau mode gelap telah menjadi standar wajib bagi sebagian besar produk digital modern, entah itu dashboard enterprise, aplikasi konsumen, e-commerce, hingga website portfolio statik seperti ini. Namun kenyataannya, banyak desainer yang salah kaprah dalam mengeksekusinya.",
+        "Kesalahan paling masif dan jamak adalah sekadar mengganti warna background menjadi hitam absolut (#000000) dan teks menjadi putih absolut (#FFFFFF). Metode ini dapat memicu 'halation' (efek cahaya kabur pada teks bagi penderita astigmatisme) yang sangat berat dan melelahkan mata ketika dibaca terlalu lama.",
+        "Alih-ahal warna hitam mutlak, desainer yang piawai umumnya menggunakan turunan abu-abu gelap yang bernuansa netral dengan sedikit tint biru atau ungu yang diatur di background. Sesuatu di kisaran #111827 (slate-900 di tailwind) ataupun #0F172A (slate-900). Hal tersebut sangat menolong saturasi saat mata pengguna memindai hierarki informasi layar.",
+        "Lebih lanjut, elevasi UI dan elemen tumpukan (seperti popover, modal, dropdown, card) pada mode terang diekspresikan dengan efisien melalui dropshadow abu-abu lembut. Namun pada kanvas gelap, bayangan tebal menjadi kurang menonjol, dan oleh karenanya hal itu dijembatani menggunakan semu cahaya border ringan, inner light (glow), dan glassmorphism minimal—semua taktik ini memberikan tingkat kedalaman spasial yang tepat."
+      ],
+      "created_at": "2026-04-02T14:30:00Z",
+      "image_url": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&q=80&w=1200",
+      "readTime": 4
+    },
+    {
+      "id": 3,
+      "slug": "optimasi-animasi-framer-motion-di-react",
+      "title": "Optimasi Animasi Framer Motion di React",
+      "category": "Tutorial",
+      "author": "Achmad Alvin Ardiansyah",
+      "excerpt": "Tips dan trik membuat animasi kompleks yang tetap berjalan mulus di 60FPS.",
+      "content": "Framer Motion adalah library wajib untuk menciptakan pengalaman modern. Tapi tahukah kamu jika diimplementasikan dengan salah, framer motion bisa menyebabkan rerender yang masif? Di tulisan ini mari kita optimalkan AnimatePresence sehingga animasi keluar maupun masuk tetap terkalkulasi dan mulus.",
+      "fullContent": [
+        "Ekosistem UI modern saat ini dituntut untuk tidak hanya menyajikan fungsionalitas yang mumpuni, tetapi juga elemen keindahan interaksi (micro-interactions) atau motion design untuk memberikan kehangatan dan responsivisme (responsiveness felt by the user). Framer Motion menjadi raja standar interaksi UI bagi pengembang di stack React.",
+        "Akan tetapi, kepopuleran alat ini seringkali dihadapkan dengan cara penggunaan deklaratif yang merusak manajemen state yang seharusnya tidak di-rerender. Menggunakan nilai initial={}, animate={} secara inline di dalam looping (map function) dapat membuat object dialokasikan terus menerus pada memory DOM react.",
+        "Untuk memecahkan masalah degradasi perfoma, developer pro mengoptimalkan metode animasi mereka dengan merangkum konstanta varian diluar siklus rendering komponen, memanfaatkan konsep 'useMemo', dan memastikan prop AnimatePresence memiliki 'mode=\"wait\"' mutlak untuk orkestrasi unmounting yang tidak tabrakan di dom tree.",
+        "Teknik rahasia lainnya adalah dengan mendelegasikan properti animasi tata letak atau layout ke framer-motion secara cermat. Dengan menyelipkan komponen 'layoutId' sederhana pada elemen yang saling terbagi, anda bisa menciptakan animasi pergeseran halus layaknya perpindahan sihir tanpa menuliskan matematika koordinat bezier sama sekali."
+      ],
+      "created_at": "2026-04-18T09:15:00Z",
+      "image_url": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&q=80&w=1200",
+      "readTime": 7
+    },
+    {
+      "id": 4,
+      "slug": "keamanan-api-dengan-laravel-sanctum-dan-jwt",
+      "title": "Keamanan API dengan Laravel Sanctum & JWT",
+      "category": "Pengembangan Web",
+      "author": "Achmad Alvin Ardiansyah",
+      "excerpt": "Bagaimana cara mengamankan endpoint API Anda dari ancaman keamanan modern.",
+      "content": "Membangun API yang cepat saja tidak cukup; keamanan adalah fondasi utama. Dalam artikel ini, kita akan membedah perbandingan Laravel Sanctum untuk aplikasi SPA dan penggunaan JWT untuk sistem microservices yang lebih kompleks.",
+      "fullContent": [
+        "Dalam ekosistem Laravel, Laravel Sanctum telah menjadi solusi de facto untuk autentikasi API pada aplikasi Single Page Application (SPA) seperti React atau Vue. Keunggulannya terletak pada kemudahan konfigurasi dan dukungannya terhadap perlindungan CSRF secara bawaan melalui stateful cookies.",
+        "Namun, ketika kita berbicara tentang skalabilitas antar layanan (inter-service communication) atau aplikasi mobile murni, JSON Web Token (JWT) seringkali menjadi pilihan yang lebih fleksibel. JWT memungkinkan kita menyimpan klaim identitas di sisi klien dalam bentuk token terenkripsi, sehingga server tidak perlu melakukan lookup ke database session pada setiap permintaan.",
+        "Kunci utama keamanan API bukan hanya pada pemilihan library, melainkan pada bagaimana kita mengelola rahasia (secrets), implementasi Rate Limiting untuk mencegah Brute Force, serta penggunaan Scopes untuk memastikan setiap token hanya memiliki akses terbatas sesuai fungsinya (Principle of Least Privilege).",
+        "Sebagai pengembang backend, kita juga harus memperhatikan sanitasi input dan validasi data yang ketat. Menggunakan Form Request di Laravel adalah cara yang sangat direkomendasikan untuk memisahkan logika validasi dari controller, membuat kode kita lebih bersih dan aman secara tekhnis."
+      ],
+      "created_at": "2026-04-19T11:00:00Z",
+      "image_url": "https://images.unsplash.com/photo-1558494949-ef010cbdcc51?auto=format&fit=crop&q=80&w=1200",
+      "readTime": 6
+    },
+    {
+      "id": 5,
+      "slug": "postgresql-vs-mongodb-memilih-database-yang-tepat",
+      "title": "PostgreSQL vs MongoDB: Memilih Database yang Tepat",
+      "category": "Pengembangan Web",
+      "author": "Achmad Alvin Ardiansyah",
+      "excerpt": "Analisis mendalam kapan harus menggunakan sistem Relasional atau NoSQL untuk proyek Anda.",
+      "content": "Memilih database bukan sekadar masalah mengikuti tren. Ini adalah tentang memahami struktur data proyek Anda. Mari kita telusuri mengapa PostgreSQL menjadi 'Swiss Army Knife' dan kapan MongoDB benar-benar tak terkalahkan.",
+      "fullContent": [
+        "Dilema antara SQL vs NoSQL seringkali membingungkan bagi pengembang pemula. PostgreSQL, sebagai database relasional paling canggih, menawarkan integritas data yang sangat ketat melalui ACID compliance. Ini menjadikannya pilihan sempurna untuk sistem keuangan, e-commerce, atau aplikasi yang memiliki skema data tetap.",
+        "Di sisi lain, MongoDB hadir dengan fleksibilitas tinggi melalui format dokumen BSON-nya. Untuk proyek yang memerlukan iterasi cepat atau memiliki data dengan skema yang sering berubah-ubah (seperti platform logistik atau sistem katalog produk yang kompleks), MongoDB menawarkan skalabilitas horizontal yang sangat mengesankan.",
+        "Menariknya, PostgreSQL modern kini memiliki dukungan luar biasa untuk tipe data JSONB. Ini berarti Anda bisa mendapatkan fleksibilitas NoSQL di dalam database relasional yang stabil. Namun, MongoDB tetap unggul dalam hal integrasi ekosistem cloud dan kemudahan sinkronisasi data real-time.",
+        "Kesimpulannya: Gunakan PostgreSQL jika integritas data dan hubungan antar entitas adalah prioritas Anda. Gunakan MongoDB jika Anda membutuhkan kecepatan dalam pengembangan prototipe dan skalabilitas data yang besar tanpa batasan skema yang kaku di awal."
+      ],
+      "created_at": "2026-04-20T15:20:00Z",
+      "image_url": "https://images.unsplash.com/photo-1544383835-bda2bc66a55d?auto=format&fit=crop&q=80&w=1200",
+      "readTime": 8
+    },
+    {
+      "id": 6,
+      "slug": "membangun-desain-responsif-yang-adaptive-dengan-tailwindcss",
+      "title": "Membangun Desain Responsif yang Adaptive dengan TailwindCSS",
+      "category": "Sistem Desain",
+      "author": "Achmad Alvin Ardiansyah",
+      "excerpt": "Teknik mutakhir menggunakan utility-first CSS untuk menciptakan interface yang sempurna di semua perangkat.",
+      "content": "Responsivitas bukan hanya tentang mengubah lebar layar. Ini tentang bagaimana konten beradaptasi dengan konteks pengguna. Pelajari cara memaksimalkan TailwindCSS untuk membuat layout yang fluid dan adaptif.",
+      "fullContent": [
+        "TailwindCSS telah merevolusi cara kita menulis CSS dengan pendekatan utility-first. Salah satu fitur terkuatnya adalah sistem breakpoint yang intuitif, memungkinkan kita menerapkan gaya yang berbeda hanya dengan menambahkan prefix seperti 'md:', 'lg:', atau 'xl:' pada class HTML kita.",
+        "Namun, desain responsif yang baik melampaui sekadar menyembunyikan atau menampilkan elemen. Kita harus memikirkan tentang tipografi fluid, penggunaan grid yang dinamis, serta navigasi yang berubah fungsi sesuai ukuran layar pengguna—misalnya dari sidebar menjadi bottom navigation pada perangkat seluler.",
+        "Dengan memanfaatkan fitur baru seperti 'container queries' atau 'group-hover' yang lebih kompleks di Tailwind, kita bisa menciptakan interaksi yang terasa sangat premium. Jangan lupa untuk selalu memprioritaskan 'Mobile-First' approach, yaitu mendesain untuk layar terkecil terlebih dahulu baru kemudian melakukan ekspansi untuk layar yang lebih besar.",
+        "Optimasi performa juga sangat penting. Tailwind secara cerdas hanya akan memasukkan class yang benar-benar Anda gunakan ke dalam bundle production, menjaga website Anda tetap ringan dan cepat dimuat bahkan pada koneksi internet yang lambat."
+      ],
+      "created_at": "2026-04-21T09:45:00Z",
+      "image_url": "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&q=80&w=1200",
+      "readTime": 5
+    },
+    {
+      "id": 7,
+      "slug": "navigasi-karir-fullstack-developer-2026",
+      "title": "Navigasi Karir Fullstack Developer di 2026",
+      "category": "Karir",
+      "author": "Achmad Alvin Ardiansyah",
+      "excerpt": "Strategi bertahan dan berkembang di tengah gempuran AI dan perubahan tren teknologi.",
+      "content": "Dunia pengembangan web di tahun 2026 menuntut lebih dari sekadar kemampuan coding. Bagaimana seorang Fullstack Developer bisa tetap relevan dan memiliki nilai tawar tinggi di industri yang serba otomatis?",
+      "fullContent": [
+        "Kita telah memasuki era di mana AI dapat menghasilkan boilerplate code dalam hitungan detik. Namun, peran Fullstack Developer tidak lantas menjadi usang. Justru, kebutuhan akan insinyur yang memahami arsitektur sistem secara utuh—dari manajemen database hingga user experience—menjadi semakin krusial.",
+        "Kunci utama bertahan di tahun 2026 adalah penguasaan terhadap 'Problem Solving' daripada sekadar 'Syntax Memorizing'. Kemampuan untuk merancang sistem yang scalable, aman, dan mudah dipelihara adalah nilai yang tidak bisa digantikan sepenuhnya oleh kecerdasan buatan.",
+        "Selain itu, soft skills seperti komunikasi teknis dan pemahaman bisnis menjadi pembeda antara 'coder' dengan 'engineer'. Anda harus mampu menjelaskan mengapa pemilihan teknologi tertentu (seperti transisi ke Edge Computing) akan berdampak positif pada bottom-line perusahaan.",
+        "Jangan lupakan pentingnya membangun personal brand dan portofolio yang jujur. Dokumentasikan perjalanan belajar Anda, berkontribusi pada proyek open source, dan teruslah berinovasi. Karir di dunia tech adalah marathon, bukan sprint—konsistensi dalam belajar hal baru adalah instrumen kesuksesan yang paling ampuh."
+      ],
+      "created_at": "2026-04-21T18:00:00Z",
+      "image_url": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&q=80&w=1200",
+      "readTime": 6
+    }
+  ]
+}

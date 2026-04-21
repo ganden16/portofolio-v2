@@ -1,0 +1,62 @@
+{
+  "hero": {
+    "greeting": "Halo, saya Achmad Alvin Ardiansyah 👋",
+    "greetingBadge": "TERSEDIA UNTUK FREELANCE",
+    "titleLine1": "Fullstack Web",
+    "titleLine2": "Developer",
+    "subtitle": "Pengembang web profesional yang fokus membangun aplikasi tangguh, mulai dari arsitektur backend hingga antarmuka interaktif responsif.",
+    "ctaPrimary": "Jelajahi Proyek",
+    "ctaSecondary": "Kontak Saya",
+    "stats": [
+      {
+        "val": "3+",
+        "label": "Tahun Pengalaman"
+      },
+      {
+        "val": "7+",
+        "label": "Real Proyek Selesai"
+      },
+      {
+        "val": "1 Juta+",
+        "label": "Baris Kode Ditulis"
+      }
+    ]
+  },
+  "about": {
+    "badge": "SEKILAS",
+    "titleLine1": "Membangun Visi",
+    "titleBadge": "Menjadi Nyata",
+    "content": "Keahlian utama saya adalah bertindak sebagai jembatan antara logika rumit infrastruktur dengan desain visual. Selama lebih dari 3 tahun, saya menguasai alur kerja pengembangan utuh dari nol (build from scratch) hingga pemeliharaan sistem tingkat mahir.",
+    "highlights": [
+      {
+        "title": "Keahlian Backend",
+        "desc": "Berpengalaman merancang Database skala besar (PostgreSQL, MySQL, Supabase, MongoDB) serta membangun logika asinkronisasi, webhook, dan konsumsi API."
+      },
+      {
+        "title": "Keahlian Frontend",
+        "desc": "Membangun antarmuka modern yang dinamis (React.js, Next.js, Vue.js) dengan paduan TailwindCSS."
+      },
+      {
+        "title": "Manajemen Ekosistem",
+        "desc": "Menguasai penuh penggunaan Docker, VPS, cPanel, hingga version control (GitHub) agar rilis proyek lebih efisien dan andal."
+      }
+    ],
+    "btnText": "Selengkapnya Tentang Saya"
+  },
+  "recentWorks": {
+    "badge": "PORTOFOLIO",
+    "titleLine1": "Arsip Proyek",
+    "titleBadge": "Singkat",
+    "viewAllText": "Lihat Semua",
+    "loadingText": "Memuat Proyek...",
+    "defaultDescription": "Penjelasan singkat mengenai aplikasi ini yang menyoroti solusi teknologi yang digunakan untuk menjawab masalah secara unik."
+  },
+  "recentArticles": {
+    "badge": "Tulisan",
+    "titleLine1": "Eksplorasi &",
+    "titleBadge": "Wawasan",
+    "viewAllText": "Semua Artikel",
+    "loadingText": "Memuat Artikel...",
+    "defaultExcerpt": "Sebuah wawasan singkat mendalam mengenai arsitektur kode, teknologi terkini, dan rekayasa perangkat lunak."
+  }
+}

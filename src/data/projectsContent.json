@@ -1,0 +1,277 @@
+{
+  "header": {
+    "badge": "ARSIP KARYA",
+    "titleLine1": "Proyek",
+    "titleBadge": "Saya",
+    "subtitle": "Daftar komprehensif dari repositori, aplikasi web, dan eksperimen kode yang pernah saya kerjakan."
+  },
+  "featured": {
+    "badge": "Proyek Unggulan",
+    "title": "Sistem Forecasting Toko Online",
+    "description": "Platform e-commerce cerdas yang mengintegrasikan algoritma peramalan (forecasting) untuk memprediksi stok barang di masa depan berdasarkan histori penjualan, membantu pemilik toko mengoptimalkan inventaris.",
+    "tech": [
+      "Laravel",
+      "Bootstrap",
+      "MySQL"
+    ],
+    "btnLive": "Lihat Live Demo",
+    "btnCode": "Kode Sumber",
+    "imageFile": "skripsi-toko-online-forecasting.png",
+    "linkLive": "#",
+    "linkCode": "#"
+  },
+  "archive": {
+    "title": "Semua Arsip"
+  },
+  "projects": [
+    {
+      "id": 1,
+      "title": "FlyWise E-Ticketing",
+      "description": "Aplikasi pemesanan tiket pesawat daring yang menawarkan pengalaman pengguna mulus mulai dari pencarian jadwal penerbangan hingga proses checkout yang aman.",
+      "tech": [
+        "Express.js",
+        "Tailwind CSS",
+        "MySQL",
+        "Next.js"
+      ],
+      "category": "Web App",
+      "imageFile": "flywise-e-ticketing.jpg",
+      "github": "https://github.com/orgs/FlyWiseBinar/repositories",
+      "demo": "#"
+    },
+    {
+      "id": 2,
+      "title": "WashWes E-Laundry",
+      "description": "Solusi manajemen layanan laundry digital yang memudahkan pelanggan untuk memesan layanan antar-jemput cucian dan memantau status cucian secara real-time.",
+      "tech": [
+        "Laravel",
+        "Bootstrap",
+        "Blade",
+        "MySQL",
+        "Wa-gateway",
+        "Midtrans"
+      ],
+      "category": "Web App",
+      "imageFile": "washwes-e-laundry.jpg",
+      "github": "https://github.com/ganden16/laundry-online-washwes",
+      "demo": "#"
+    },
+    {
+      "id": 3,
+      "title": "Adhi Cahaya Global",
+      "description": "Landing page perusahaan ekspor komoditas yang dirancang untuk membangun kepercayaan klien internasional dengan menampilkan katalog produk unggulan dan profil bisnis yang profesional.",
+      "tech": [
+        "Laravel",
+        "Blade",
+        "Alpine.js",
+        "Tailwind CSS",
+        "SEO Friendly",
+        "2 Language",
+        "MySQL"
+      ],
+      "category": "Website",
+      "imageFile": "adhicahayaglobal-landingpage-exportir.png",
+      "github": "https://github.com/ganden16/acg",
+      "demo": "https://adhicahayaglobal.com"
+    },
+    {
+      "id": 4,
+      "title": "Healthcare Remote Circle",
+      "description": "Platform edukasi dan produk digital yang menyediakan berbagai bootcamp online dan materi pembelajaran interaktif bagi para pelajar maupun profesional.",
+      "tech": [
+        "Laravel",
+        "Blade",
+        "Alpine.js",
+        "Tailwind CSS",
+        "SEO Friendly",
+        "2 Language",
+        "MySQL"
+      ],
+      "category": "Web App",
+      "imageFile": "healthcareremotecircle-digital-product-and-online-bootcamp.png",
+      "github": "https://github.com/ganden16/e-course",
+      "demo": "https://healthcareremotecircle.com"
+    },
+    {
+      "id": 5,
+      "title": "RESTry Resep Makanan",
+      "description": "Aplikasi direktori resep masakan yang memungkinkan pengguna untuk mencari, menyimpan, dan berbagi resep favorit mereka dalam antarmuka yang bersih dan responsif.",
+      "tech": [
+        "Laravel",
+        "Blade",
+        "Bootstrap",
+        "Custom CSS",
+        "MySQL"
+      ],
+      "category": "Website",
+      "imageFile": "restry-web resep makanan.jpg",
+      "github": "https://github.com/ganden16/pemweb-UAS",
+      "demo": "#"
+    },
+    {
+      "id": 6,
+      "title": "E-Commerce Forecasting",
+      "description": "Sistem toko online yang dilengkapi dengan fitur peramalan penjualan untuk membantu manajemen dalam pengambilan keputusan strategis terkait pengadaan stok.",
+      "tech": [
+        "Laravel",
+        "Next.js",
+        "Tailwind CSS",
+        "Wa-gateway",
+        "Midtrans",
+        "MySQL"
+      ],
+      "category": "Web App",
+      "imageFile": "skripsi-toko-online-forecasting.png",
+      "github": "https://github.com/ganden16/e-commerce-with-forecasting",
+      "demo": "#"
+    }
+  ],
+  "techStack": {
+    "titleLine1": "Ekosistem",
+    "titleBadge": "Teknologi",
+    "subtitle": "Kumpulan bahasa pemrograman, kerangka kerja, database, dan alat komputasi yang menjadi landasan utama karya-karya saya.",
+    "categories": [
+      {
+        "id": 1,
+        "name": "Bahasa Pemrograman",
+        "desc": "Inti instruksi logika dari setiap baris per baris kode yang diterjemahkan server.",
+        "icon": "Code2",
+        "tools": [
+          {
+            "name": "PHP",
+            "url": "https://www.php.net/"
+          },
+          {
+            "name": "JavaScript",
+            "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "name": "Framework Keahlian",
+        "desc": "Perpaduan susunan Frontend cantik & Backend mutakhir terstruktur.",
+        "icon": "Blocks",
+        "tools": [
+          {
+            "name": "React.js",
+            "url": "https://react.dev/"
+          },
+          {
+            "name": "Next.js",
+            "url": "https://nextjs.org/"
+          },
+          {
+            "name": "Vue.js",
+            "url": "https://vuejs.org/"
+          },
+          {
+            "name": "Tailwind CSS",
+            "url": "https://tailwindcss.com/"
+          },
+          {
+            "name": "Laravel",
+            "url": "https://laravel.com/"
+          },
+          {
+            "name": "Express.js",
+            "url": "https://expressjs.com/"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "name": "Sistem Basis Data",
+        "desc": "Pengelolaan data skala besar yang aman, tangguh, serta tahan banting.",
+        "icon": "Database",
+        "tools": [
+          {
+            "name": "MySQL",
+            "url": "https://www.mysql.com/"
+          },
+          {
+            "name": "MariaDB",
+            "url": "https://mariadb.org/"
+          },
+          {
+            "name": "PostgreSQL",
+            "url": "https://www.postgresql.org/"
+          },
+          {
+            "name": "MongoDB",
+            "url": "https://www.mongodb.com/"
+          },
+          {
+            "name": "Supabase",
+            "url": "https://supabase.com/"
+          },
+          {
+            "name": "Firestore",
+            "url": "https://firebase.google.com/docs/firestore"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "Alat & Komputasi Awan",
+        "desc": "Penunjang kelancaran manajemen peluncuran versi kode ke industri.",
+        "icon": "Cloud",
+        "tools": [
+          {
+            "name": "VS Code",
+            "url": "https://code.visualstudio.com/"
+          },
+          {
+            "name": "GitHub",
+            "url": "https://github.com/"
+          },
+          {
+            "name": "Postman",
+            "url": "https://www.postman.com/"
+          },
+          {
+            "name": "Docker",
+            "url": "https://www.docker.com/"
+          },
+          {
+            "name": "TablePlus",
+            "url": "https://tableplus.com/"
+          },
+          {
+            "name": "Navicat",
+            "url": "https://www.navicat.com/"
+          },
+          {
+            "name": "Terminal",
+            "url": "https://linuxcommand.org/"
+          },
+          {
+            "name": "Jira",
+            "url": "https://www.atlassian.com/software/jira"
+          },
+          {
+            "name": "cPanel",
+            "url": "https://cpanel.net/"
+          },
+          {
+            "name": "VPS",
+            "url": "https://en.wikipedia.org/wiki/Virtual_private_server"
+          },
+          {
+            "name": "Figma",
+            "url": "https://www.figma.com/"
+          },
+          {
+            "name": "Trello",
+            "url": "https://trello.com/"
+          }
+        ]
+      }
+    ]
+  },
+  "cta": {
+    "title": "Punya ide proyek menarik?",
+    "subtitle": "Mari gabungkan visi Anda dengan keahlian teknis saya untuk membangun produk digital berkualitas tinggi.",
+    "btnText": "Mulai Kolaborasi"
+  }
+}

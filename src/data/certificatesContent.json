@@ -1,0 +1,113 @@
+{
+  "header": {
+    "titleLine1": "Pencapaian &",
+    "titleBadge": "Sertifikasi",
+    "subtitle": "Kumpulan lisensi, kredensial, sertifikat keahlian, dan penghargaan resmi yang telah saya raih."
+  },
+  "items": [
+    {
+      "id": 1,
+      "title": "Fullstack Web Developer",
+      "issuer": "ITBox",
+      "date": "2022",
+      "imageFile": "itbox-fullstack.png",
+      "credentialUrl": "#"
+    },
+    {
+      "id": 2,
+      "title": "Fullstack Web Developer (MSIB)",
+      "issuer": "Binar Academy",
+      "date": "2023",
+      "imageFile": "binar-academy-msib.jpg",
+      "credentialUrl": "#"
+    },
+    {
+      "id": 3,
+      "title": "Most Progressive Student",
+      "issuer": "Binar Academy",
+      "date": "2023",
+      "imageFile": "binar-most-progressive-student.jpg",
+      "credentialUrl": "#"
+    },
+    {
+      "id": 4,
+      "title": "Laravel Web Development",
+      "issuer": "Lokapro",
+      "date": "2022",
+      "imageFile": "lokpro-laravel.png",
+      "credentialUrl": "#"
+    },
+    {
+      "id": 5,
+      "title": "Cloud Practitioner Essentials (AWS)",
+      "issuer": "Dicoding",
+      "date": "2022",
+      "imageFile": "dicoding-aws-dasar.png",
+      "credentialUrl": "#"
+    },
+    {
+      "id": 6,
+      "title": "Pemrograman Web Dasar",
+      "issuer": "Dicoding",
+      "date": "2022",
+      "imageFile": "dicoding-web-dasar.png",
+      "credentialUrl": "#"
+    },
+    {
+      "id": 7,
+      "title": "UI/UX & Digital Marketing (MSIB)",
+      "issuer": "NF Academy",
+      "date": "2024",
+      "imageFile": "nfa-msib.jpg",
+      "credentialUrl": "#"
+    },
+    {
+      "id": 8,
+      "title": "Digital Marketing & Data Science",
+      "issuer": "Maxy Academy",
+      "date": "2024",
+      "imageFile": "maxy-academy.jpg",
+      "credentialUrl": "#"
+    },
+    {
+      "id": 9,
+      "title": "JavaScript Mastery",
+      "issuer": "Udemy",
+      "date": "2022",
+      "imageFile": "udemy-js.png",
+      "credentialUrl": "#"
+    },
+    {
+      "id": 10,
+      "title": "Laravel Development",
+      "issuer": "Udemy",
+      "date": "2023",
+      "imageFile": "udemy-laravel.jpg",
+      "credentialUrl": "#"
+    },
+    {
+      "id": 11,
+      "title": "MySQL Database",
+      "issuer": "Udemy",
+      "date": "2023",
+      "imageFile": "udemy-mysql.jpg",
+      "credentialUrl": "#"
+    },
+    {
+      "id": 12,
+      "title": "Node.js & Express.js",
+      "issuer": "Udemy",
+      "date": "2023",
+      "imageFile": "udemy-node-express.png",
+      "credentialUrl": "#"
+    },
+    {
+      "id": 13,
+      "title": "PHP Programming",
+      "issuer": "Udemy",
+      "date": "2022",
+      "imageFile": "udemy-php.png",
+      "credentialUrl": "#"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "header": {
+    "titleLine1": "Galeri",
+    "titleBadge": "Kreatif",
+    "subtitle": "Eksplorasi visual dan teknis dalam membangun solusi digital yang estetis, fungsional, dan berdampak tinggi bagi pengguna."
+  },
+  "filter": {
+    "label": "Kategori:",
+    "emptyMessage": "Belum ada karya yang ditampilkan untuk kategori ini."
+  },
+  "items": [
+    {
+      "id": 1,
+      "title": "Fintech Dashboard Pro",
+      "category": "Web App",
+      "image_url": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=1200",
+      "description": "Platform analitik keuangan tingkat lanjut dengan visualisasi data real-time, manajemen aset, dan laporan otomatis yang mendalam."
+    },
+    {
+      "id": 2,
+      "title": "AI Image Generator",
+      "category": "AI / ML",
+      "image_url": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&q=80&w=1200",
+      "description": "Aplikasi React yang memanfaatkan model difusi AI untuk menghasilkan karya seni digital berkualitas tinggi dari deskripsi teks sederhana."
+    },
+    {
+      "id": 3,
+      "title": "Neon E-Commerce",
+      "category": "Website",
+      "image_url": "https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?auto=format&fit=crop&q=80&w=1200",
+      "description": "Toko daring modern dengan desain visual mencolok, sistem manajemen pesanan yang efisien, dan integrasi pembayaran multi-platform."
+    },
+    {
+      "id": 4,
+      "title": "Green Energy Monitor",
+      "category": "IoT / Dashboard",
+      "image_url": "https://images.unsplash.com/photo-1558346490-a72e53ae2d4f?auto=format&fit=crop&q=80&w=1200",
+      "description": "Dashboard manajemen energi pintar yang memantau performa panel surya dan konsumsi listrik rumah tangga secara efisien."
+    },
+    {
+      "id": 5,
+      "title": "Neo Fitness App",
+      "category": "Mobile App",
+      "image_url": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&q=80&w=1200",
+      "description": "Aplikasi seluler yang menggabungkan pelacakan aktivitas fisik dengan elemen permainan (gamification) untuk meningkatkan motivasi pengguna."
+    },
+    {
+      "id": 6,
+      "title": "Luxe Watch Store",
+      "category": "E-Commerce",
+      "image_url": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&q=80&w=1200",
+      "description": "Butik jam tangan mewah digital dengan katalog resolusi tinggi, fitur 'virtual try-on', dan narasi brand yang elegan."
+    },
+    {
+      "id": 7,
+      "title": "Cloud Stream",
+      "category": "SaaS Platform",
+      "image_url": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=1200",
+      "description": "Platform SaaS untuk pengelolaan dan distribusi konten video streaming dengan latensi rendah dan keamanan tingkat industri."
+    },
+    {
+      "id": 8,
+      "title": "Minimalist Portfolio",
+      "category": "Design",
+      "image_url": "https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&q=80&w=1200",
+      "description": "Identitas visual dan portofolio digital yang menggunakan tipografi bersih dan tata letak minimalis untuk menonjolkan esensi karya."
+    },
+    {
+      "id": 9,
+      "title": "AI Voice Assistant",
+      "category": "AI / ML",
+      "image_url": "https://images.unsplash.com/photo-1589254065878-42c9da997008?auto=format&fit=crop&q=80&w=1200",
+      "description": "Antarmuka suara pintar yang mampu memahami konteks percakapan kompleks dan mengotomatiskan tugas rutin pengguna."
+    },
+    {
+      "id": 10,
+      "title": "Crypto Pulse",
+      "category": "Web App",
+      "image_url": "https://images.unsplash.com/photo-1621761191319-c6fb5200c415?auto=format&fit=crop&q=80&w=1200",
+      "description": "Aplikasi web yang menyajikan data pasar kripto secara dinamis dengan grafik interaktif dan notifikasi perubahan harga instan."
+    },
+    {
+      "id": 11,
+      "title": "Space Tourism UI",
+      "category": "UI/UX Design",
+      "image_url": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=1200",
+      "description": "Explorasi desain antarmuka futuristik untuk manajemen perjalanan luar angkasa komersial dengan fokus pada pengalaman yang imersif."
+    },
+    {
+      "id": 12,
+      "title": "Organic Harvest",
+      "category": "E-Commerce",
+      "image_url": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&q=80&w=1200",
+      "description": "Platform perdagangan produk pertanian organik yang menghubungkan petani lokal secara langsung dengan konsumen melalui sistem kirim terjadwal."
+    }
+  ],
+  "creativeProcess": {
+    "title": "Alur Kerja Kreatif",
+    "subtitle": "Metodologi terstruktur yang saya gunakan untuk mentransformasi konsep abstrak menjadi pengalaman digital yang bermakna.",
+    "steps": [
+      {
+        "step": "01",
+        "title": "Empati & Riset",
+        "desc": "Mendalami masalah dari perspektif pengguna dan melakukan riset pasar untuk membangun fondasi yang kuat."
+      },
+      {
+        "step": "02",
+        "title": "Ideasi & Konsep",
+        "desc": "Eksplorasi kreatif melalui sketsa dan wireframe untuk menemukan arsitektur informasi yang paling intuitif."
+      },
+      {
+        "step": "03",
+        "title": "Desain Visual",
+        "desc": "Menerapkan estetika modern, sistem desain yang konsisten, dan detail mikro untuk menghidupkan antarmuka."
+      },
+      {
+        "step": "04",
+        "title": "Pengembangan Tangkas",
+        "desc": "Implementasi kode yang bersih dan performatif menggunakan teknologi terkini untuk skalabilitas masa depan."
+      },
+      {
+        "step": "05",
+        "title": "Iterasi & Optimasi",
+        "desc": "Pengujian berkelanjutan dan penyempurnaan berdasarkan feedback nyata untuk mencapai keunggulan produk."
+      },
+      {
+        "step": "06",
+        "title": "Peluncuran & Dukungan",
+        "desc": "Menyebarluaskan produk ke audiens target dan memastikan stabilitas serta performa optimal setelah peluncuran."
+      }
+    ]
+  }
+}

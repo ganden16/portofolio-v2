@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Portfolio Admin Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#5b13ec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#161022",
+                        "card-dark": "#1e172e",
+                        "border-dark": "#2d2440",
+                        "text-main": "#e2d9f3",
+                        "text-muted": "#a492c9",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-text-main overflow-hidden">
+<div class="flex h-screen w-full overflow-hidden">
+<!-- Sidebar -->
+<div class="hidden md:flex flex-col w-64 border-r border-border-dark bg-background-dark h-full">
+<div class="p-6">
+<div class="flex items-center gap-3">
+<div class="h-10 w-10 rounded-full bg-gradient-to-br from-primary to-purple-800 p-0.5">
+<div class="h-full w-full rounded-full bg-cover bg-center" data-alt="User profile avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD5pg8_WhoWc8kAvncuLNBu2SSo1b0GH5t8KYYlo_8MeTAPZL-3VDV-wImqbX3yCqRi5Ej1mGEKQteNN8fW2QNXiHDyOCjYTtTTL3FAJNNJhYYxJmlAvPz12dgae0ipZ4GQsioINEbiHkgCsKjtOShnNrTiP6wtAE-w60cWaK6yYMtXHvoZpQJELlZ-RsWINIRbgaSrEAQg0wYT2eeTAlBWL37-N9Wi5j4DPRHvjmrhQAGa3s52RuOaUhXraDtg4UKsdZyd-kMWIyo");'></div>
+</div>
+<div>
+<h1 class="text-sm font-bold text-white">Alex Morgan</h1>
+<p class="text-xs text-text-muted">Creative Director</p>
+</div>
+</div>
+</div>
+<nav class="flex-1 px-4 space-y-2 mt-4 overflow-y-auto">
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg bg-primary/20 text-primary dark:text-white group transition-colors" href="#">
+<span class="material-symbols-outlined text-[20px]">dashboard</span>
+<span class="text-sm font-medium">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-text-muted hover:bg-white/5 hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined text-[20px]">article</span>
+<span class="text-sm font-medium">Posts</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-text-muted hover:bg-white/5 hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined text-[20px]">photo_library</span>
+<span class="text-sm font-medium">Gallery</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-text-muted hover:bg-white/5 hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined text-[20px]">work</span>
+<span class="text-sm font-medium">Projects</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-text-muted hover:bg-white/5 hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined text-[20px]">bar_chart</span>
+<span class="text-sm font-medium">Analytics</span>
+</a>
+</nav>
+<div class="p-4 border-t border-border-dark space-y-2">
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-text-muted hover:bg-white/5 hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined text-[20px]">settings</span>
+<span class="text-sm font-medium">Settings</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-text-muted hover:bg-white/5 hover:text-red-400 transition-colors" href="#">
+<span class="material-symbols-outlined text-[20px]">logout</span>
+<span class="text-sm font-medium">Logout</span>
+</a>
+</div>
+</div>
+<!-- Main Content -->
+<div class="flex-1 flex flex-col h-full overflow-hidden relative">
+<!-- Header Mobile -->
+<header class="md:hidden flex items-center justify-between p-4 border-b border-border-dark bg-background-dark">
+<div class="flex items-center gap-3">
+<div class="h-8 w-8 rounded-full bg-cover bg-center" data-alt="User profile avatar small" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDvPxhu01YRFiOtY91RqGjfnqgaGDTYC9jNxl0c4x6lzmuhr5khm8vbZjT2Z6snXN6UKY9NRG18EdO4yAG_1nkCoTZr747XiMJpcidfWAZRLkjZx4aS7tZSO5aStHrv0FU1nWS7onSsE8vNcUPgx080b76oQZnW0TcF6eMZxBhLLBSKPncQE6kbqBvRAi2pEyfe85Rg1HxABxvOfdtgG6EJB17WofH7WGF-IXWdbT8WjWp81d4cqBWWgtl0WlgriAG57WrWPdOAp-Q");'></div>
+<span class="font-bold text-white">Dashboard</span>
+</div>
+<button class="text-white">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</header>
+<!-- Scrollable Content Area -->
+<main class="flex-1 overflow-y-auto p-4 md:p-8 pb-20">
+<div class="max-w-6xl mx-auto space-y-8">
+<!-- Welcome / Hero -->
+<div class="relative w-full rounded-xl overflow-hidden bg-card-dark min-h-[160px] flex flex-col justify-center px-6 md:px-10 border border-border-dark">
+<div class="absolute inset-0 opacity-20 bg-[url('https://placeholder.pics/svg/800x400')] bg-cover bg-center" data-alt="Abstract geometric purple pattern"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-background-dark via-background-dark/90 to-transparent"></div>
+<div class="relative z-10">
+<h2 class="text-2xl md:text-3xl font-bold text-white mb-2">Welcome back, Alex!</h2>
+<p class="text-text-muted max-w-lg">Here's what's happening with your portfolio today. You have 3 new project inquiries.</p>
+</div>
+</div>
+<!-- Stats Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<!-- Stat Card 1 -->
+<div class="bg-card-dark border border-border-dark rounded-xl p-5 hover:border-primary/50 transition-colors group">
+<div class="flex justify-between items-start mb-4">
+<div class="bg-primary/10 p-2 rounded-lg text-primary group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined">group</span>
+</div>
+<span class="bg-green-500/10 text-green-400 text-xs font-medium px-2 py-1 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">trending_up</span>
+                                    +12%
+                                </span>
+</div>
+<h3 class="text-text-muted text-sm font-medium mb-1">Total Visitors</h3>
+<p class="text-2xl font-bold text-white">12,543</p>
+</div>
+<!-- Stat Card 2 -->
+<div class="bg-card-dark border border-border-dark rounded-xl p-5 hover:border-primary/50 transition-colors group">
+<div class="flex justify-between items-start mb-4">
+<div class="bg-primary/10 p-2 rounded-lg text-primary group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined">visibility</span>
+</div>
+<span class="bg-green-500/10 text-green-400 text-xs font-medium px-2 py-1 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">trending_up</span>
+                                    +5.2%
+                                </span>
+</div>
+<h3 class="text-text-muted text-sm font-medium mb-1">Project Views</h3>
+<p class="text-2xl font-bold text-white">8,210</p>
+</div>
+<!-- Stat Card 3 -->
+<div class="bg-card-dark border border-border-dark rounded-xl p-5 hover:border-primary/50 transition-colors group">
+<div class="flex justify-between items-start mb-4">
+<div class="bg-primary/10 p-2 rounded-lg text-primary group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined">favorite</span>
+</div>
+<span class="bg-green-500/10 text-green-400 text-xs font-medium px-2 py-1 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">trending_up</span>
+                                    +18%
+                                </span>
+</div>
+<h3 class="text-text-muted text-sm font-medium mb-1">Blog Engagement</h3>
+<p class="text-2xl font-bold text-white">4,102</p>
+</div>
+</div>
+<!-- Charts Row -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+<!-- Visitor Trends Chart -->
+<div class="bg-card-dark border border-border-dark rounded-xl p-6 flex flex-col">
+<div class="flex justify-between items-center mb-6">
+<h3 class="text-white font-bold text-lg">Visitor Trends</h3>
+<select class="bg-background-dark border border-border-dark text-text-muted text-xs rounded-lg px-2 py-1 focus:outline-none focus:border-primary">
+<option>Last 7 Days</option>
+<option>Last 30 Days</option>
+</select>
+</div>
+<div class="flex-1 min-h-[200px] w-full relative">
+<!-- Simple SVG Line Chart Representation -->
+<svg class="w-full h-full overflow-visible" viewbox="0 0 400 150">
+<defs>
+<lineargradient id="chartGradient" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#5b13ec" stop-opacity="0.3"></stop>
+<stop offset="100%" stop-color="#5b13ec" stop-opacity="0"></stop>
+</lineargradient>
+</defs>
+<!-- Grid lines -->
+<line stroke="#2d2440" stroke-width="1" x1="0" x2="400" y1="150" y2="150"></line>
+<line stroke="#2d2440" stroke-dasharray="4" stroke-width="1" x1="0" x2="400" y1="100" y2="100"></line>
+<line stroke="#2d2440" stroke-dasharray="4" stroke-width="1" x1="0" x2="400" y1="50" y2="50"></line>
+<line stroke="#2d2440" stroke-dasharray="4" stroke-width="1" x1="0" x2="400" y1="0" y2="0"></line>
+<!-- Path -->
+<path d="M0,120 C40,110 60,60 100,50 C140,40 160,80 200,90 C240,100 260,30 300,40 C340,50 360,20 400,10" fill="none" stroke="#5b13ec" stroke-width="3"></path>
+<path d="M0,120 C40,110 60,60 100,50 C140,40 160,80 200,90 C240,100 260,30 300,40 C340,50 360,20 400,10 V150 H0 Z" fill="url(#chartGradient)"></path>
+<!-- Points -->
+<circle cx="100" cy="50" fill="#161022" r="4" stroke="#fff" stroke-width="2"></circle>
+<circle cx="200" cy="90" fill="#161022" r="4" stroke="#fff" stroke-width="2"></circle>
+<circle cx="300" cy="40" fill="#161022" r="4" stroke="#fff" stroke-width="2"></circle>
+</svg>
+</div>
+<div class="flex justify-between mt-4 text-xs text-text-muted">
+<span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+</div>
+</div>
+<!-- Project Engagement Bar Chart -->
+<div class="bg-card-dark border border-border-dark rounded-xl p-6 flex flex-col">
+<div class="flex justify-between items-center mb-6">
+<h3 class="text-white font-bold text-lg">Engagement by Project</h3>
+<div class="flex gap-2 text-xs">
+<span class="flex items-center gap-1 text-text-muted"><div class="w-2 h-2 rounded-full bg-primary"></div> Views</span>
+<span class="flex items-center gap-1 text-text-muted"><div class="w-2 h-2 rounded-full bg-purple-300"></div> Likes</span>
+</div>
+</div>
+<div class="flex-1 w-full flex items-end justify-between gap-4 px-2 min-h-[200px]">
+<!-- Bar 1 -->
+<div class="flex flex-col items-center gap-2 w-full group cursor-pointer">
+<div class="w-full bg-primary/20 rounded-t-sm h-[120px] relative overflow-hidden group-hover:opacity-80 transition-opacity">
+<div class="absolute bottom-0 w-full bg-primary h-[80%]"></div>
+</div>
+<span class="text-xs text-text-muted">Proj A</span>
+</div>
+<!-- Bar 2 -->
+<div class="flex flex-col items-center gap-2 w-full group cursor-pointer">
+<div class="w-full bg-primary/20 rounded-t-sm h-[160px] relative overflow-hidden group-hover:opacity-80 transition-opacity">
+<div class="absolute bottom-0 w-full bg-primary h-[60%]"></div>
+</div>
+<span class="text-xs text-text-muted">Proj B</span>
+</div>
+<!-- Bar 3 -->
+<div class="flex flex-col items-center gap-2 w-full group cursor-pointer">
+<div class="w-full bg-primary/20 rounded-t-sm h-[90px] relative overflow-hidden group-hover:opacity-80 transition-opacity">
+<div class="absolute bottom-0 w-full bg-primary h-[90%]"></div>
+</div>
+<span class="text-xs text-text-muted">Proj C</span>
+</div>
+<!-- Bar 4 -->
+<div class="flex flex-col items-center gap-2 w-full group cursor-pointer">
+<div class="w-full bg-primary/20 rounded-t-sm h-[190px] relative overflow-hidden group-hover:opacity-80 transition-opacity">
+<div class="absolute bottom-0 w-full bg-primary h-[75%]"></div>
+</div>
+<span class="text-xs text-text-muted">Proj D</span>
+</div>
+<!-- Bar 5 -->
+<div class="flex flex-col items-center gap-2 w-full group cursor-pointer">
+<div class="w-full bg-primary/20 rounded-t-sm h-[140px] relative overflow-hidden group-hover:opacity-80 transition-opacity">
+<div class="absolute bottom-0 w-full bg-primary h-[50%]"></div>
+</div>
+<span class="text-xs text-text-muted">Proj E</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Section: Recent Activity & Quick Draft -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+<!-- Recent Activity -->
+<div class="lg:col-span-2 bg-card-dark border border-border-dark rounded-xl p-6">
+<div class="flex justify-between items-center mb-6">
+<h3 class="text-white font-bold text-lg">Recent Activity</h3>
+<button class="text-primary text-sm font-medium hover:text-white transition-colors">View All</button>
+</div>
+<div class="space-y-4">
+<!-- Activity Item 1 -->
+<div class="flex items-center gap-4 p-3 rounded-lg hover:bg-white/5 transition-colors">
+<div class="h-10 w-10 rounded-full bg-blue-500/20 flex items-center justify-center text-blue-400">
+<span class="material-symbols-outlined text-[20px]">comment</span>
+</div>
+<div class="flex-1">
+<p class="text-sm text-white font-medium">New comment on <span class="text-primary">"Modern UI Trends"</span></p>
+<p class="text-xs text-text-muted">Sarah Jenkins • 2 mins ago</p>
+</div>
+<button class="text-text-muted hover:text-white">
+<span class="material-symbols-outlined text-[20px]">more_vert</span>
+</button>
+</div>
+<!-- Activity Item 2 -->
+<div class="flex items-center gap-4 p-3 rounded-lg hover:bg-white/5 transition-colors">
+<div class="h-10 w-10 rounded-full bg-green-500/20 flex items-center justify-center text-green-400">
+<span class="material-symbols-outlined text-[20px]">check_circle</span>
+</div>
+<div class="flex-1">
+<p class="text-sm text-white font-medium">Project <span class="text-primary">"E-commerce Redesign"</span> published</p>
+<p class="text-xs text-text-muted">System • 2 hours ago</p>
+</div>
+<button class="text-text-muted hover:text-white">
+<span class="material-symbols-outlined text-[20px]">more_vert</span>
+</button>
+</div>
+<!-- Activity Item 3 -->
+<div class="flex items-center gap-4 p-3 rounded-lg hover:bg-white/5 transition-colors">
+<div class="h-10 w-10 rounded-full bg-purple-500/20 flex items-center justify-center text-purple-400">
+<span class="material-symbols-outlined text-[20px]">person_add</span>
+</div>
+<div class="flex-1">
+<p class="text-sm text-white font-medium">New subscriber <span class="text-primary">mike@example.com</span></p>
+<p class="text-xs text-text-muted">Newsletter • 5 hours ago</p>
+</div>
+<button class="text-text-muted hover:text-white">
+<span class="material-symbols-outlined text-[20px]">more_vert</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Quick Draft -->
+<div class="bg-card-dark border border-border-dark rounded-xl p-6 flex flex-col">
+<h3 class="text-white font-bold text-lg mb-4">Quick Draft</h3>
+<form class="flex flex-col gap-4 flex-1">
+<div>
+<label class="sr-only" for="title">Title</label>
+<input class="w-full bg-background-dark border border-border-dark rounded-lg px-4 py-2 text-white placeholder-text-muted focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" id="title" placeholder="Title" type="text"/>
+</div>
+<div class="flex-1">
+<label class="sr-only" for="content">Content</label>
+<textarea class="w-full h-full min-h-[120px] bg-background-dark border border-border-dark rounded-lg px-4 py-3 text-white placeholder-text-muted focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary resize-none" id="content" placeholder="What's on your mind?"></textarea>
+</div>
+<div class="flex justify-end pt-2">
+<button class="bg-primary hover:bg-primary/90 text-white px-5 py-2 rounded-lg text-sm font-medium transition-colors flex items-center gap-2" type="button">
+<span class="material-symbols-outlined text-[18px]">save</span>
+                                        Save Draft
+                                    </button>
+</div>
+</form>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+</body></html>
